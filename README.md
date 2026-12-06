@@ -9,6 +9,8 @@
 
 ![](internet-of-trash.png)
 
+![](cup-1.png)
+
 ![](cardboardsign1.png)
 
 ![](cardboardsign2.png)
